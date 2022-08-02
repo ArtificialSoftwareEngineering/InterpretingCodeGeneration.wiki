@@ -7,6 +7,7 @@ These are the most relevant actions we should follow according to reviewers:
 |A big gap between sections 4 to 5| This gap can be solved if we go directly to explain in a simple manner how to use the framework|
 
 ## Tasks
+- [ ] Change NLM to NCM
 - [ ] Title: A Primer In Causal Inference for Naural Models Interpretability
 - [ ] Clarify what icodegen semi-automates and what not, and explain the manual cost of its inputs, such as constructing the taxonomy. Same for testbeds. What was the manual effort to shape the testbeds that causal models need (labeling)? 
 - [ ] Answer the question: is it feasible for SE to adopt this methodology? It may be that this methodology is analogous to controlled experiments, which is the gold standard of science. Why adopt this methodology? Explain how to facilitate the usage of this methodology in SE. 
